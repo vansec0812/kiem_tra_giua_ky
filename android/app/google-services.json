@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "664636953702",
+    "project_id": "nguyenvansec-64a78",
+    "storage_bucket": "nguyenvansec-64a78.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664636953702:android:158f923ea92c07b3bd09a7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app_235104085"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqkYPGZz1j7kiR_BMsqIrSZQjF2phPLiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664636953702:android:0347a7447ea2072dbd09a7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app_2351060485"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqkYPGZz1j7kiR_BMsqIrSZQjF2phPLiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
